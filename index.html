@@ -3,219 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#070b1c">
-<meta name="description" content="Пиксел арт сансрын атласаар нарны аймаг, од, дагуул, галактикийг танин мэдээрэй.">
-<title>Оддын атлас — Пиксел сансрын аялал</title>
+<meta name="theme-color" content="#08091d">
+<meta name="description" content="12 ордыг пиксел одны зураг, товч мэдээлэл, уламжлалт бэлгэдлээр танин мэдэх зурхайн аялал.">
+<title>Зодиак — Оддын ордын аялал</title>
 <style>
-:root{--bg:#070b1c;--panel:#111a34;--panel2:#172344;--line:#29375c;--text:#edf2ff;--muted:#a2b1d1;--purple:#b3a0ff;--cyan:#8ce9f1;--gold:#ffd879;--pink:#f5a5d2;--shadow:0 18px 60px #02040c99}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 72% 8%,#232354 0,transparent 28%),radial-gradient(ellipse at 8% 66%,#17264b 0,transparent 32%),var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,sans-serif}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.42;background-image:radial-gradient(#e6e8ff 1px,transparent 1px),radial-gradient(#8ce9f1 1px,transparent 1px),radial-gradient(#b3a0ff 1px,transparent 1px);background-size:97px 89px,151px 127px,211px 173px;background-position:12px 20px,54px 73px,120px 6px}
-button,input{font:inherit}button{cursor:pointer}.shell{width:min(1220px,calc(100% - 36px));margin:auto;padding:24px 0 44px;position:relative}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:36px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.09em;font-size:14px}.brand-mark{width:40px;height:40px;display:grid;place-items:center;background:#1d2952;border:1px solid #526296;color:var(--gold);font-size:20px;box-shadow:0 0 25px #8e86ff35}.top-tag{font-size:11px;letter-spacing:.13em;color:var(--cyan);border:1px solid #35436a;background:#101a35;padding:9px 13px}
-.hero{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}.eyebrow{color:var(--cyan);font-size:11px;letter-spacing:.18em;font-weight:900}.hero h1{font-size:clamp(34px,5.5vw,62px);line-height:1.02;letter-spacing:-.055em;margin:11px 0 12px;max-width:720px}.hero p{font-size:15px;color:var(--muted);line-height:1.65;max-width:680px;margin:0}.hero-stats{display:flex;gap:9px;flex-wrap:wrap;justify-content:flex-end}.stat-chip{border:1px solid var(--line);background:#111a34d9;padding:9px 12px;color:#c9d6f1;font-size:11px;white-space:nowrap}.stat-chip b{color:var(--gold)}
-.layout{display:grid;grid-template-columns:minmax(280px,.88fr) minmax(400px,1.32fr);gap:17px;align-items:stretch}.panel{background:linear-gradient(160deg,#121c39f2,#0d142bf5);border:1px solid var(--line);box-shadow:var(--shadow);position:relative}.facts{padding:clamp(21px,3vw,32px);display:flex;flex-direction:column;min-height:535px}.facts:before,.sky-panel:before{content:"";position:absolute;inset:5px;border:1px solid #ffffff0a;pointer-events:none}.fact-type{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:11px;letter-spacing:.12em;font-weight:900;text-transform:uppercase}.pixel-dot{width:8px;height:8px;background:var(--gold);box-shadow:0 0 12px currentColor}.facts h2{font-size:clamp(31px,4vw,46px);letter-spacing:-.045em;margin:18px 0 8px}.facts .subtitle{font-size:14px;line-height:1.6;color:#c2cde5;margin:0 0 18px}.rule{height:1px;background:linear-gradient(90deg,var(--purple),transparent);margin:3px 0 17px}.fact-label{font-size:10px;letter-spacing:.16em;color:var(--purple);font-weight:900;margin-bottom:9px}.fact-copy{font-size:14px;line-height:1.75;color:#e0e8fb;margin:0}.fact-extra{font-size:12px;line-height:1.65;color:var(--muted);margin:14px 0 0}.fact-footer{margin-top:auto;padding-top:25px;display:flex;align-items:center;gap:9px;color:#91a2c9;font-size:10px;letter-spacing:.06em}.source-dot{width:6px;height:6px;background:var(--cyan)}
-.sky-panel{padding:13px;min-height:535px;display:flex;flex-direction:column}.sky-stage{position:relative;overflow:hidden;flex:1;min-height:310px;display:grid;place-items:center;border:1px solid #27365c;background:radial-gradient(ellipse at 50% 52%,#1f3061 0,#111a39 31%,#090f22 72%);isolation:isolate}
-.sky-stage:before{content:"";position:absolute;inset:0;opacity:.45;background-image:linear-gradient(#8ba2d812 1px,transparent 1px),linear-gradient(90deg,#8ba2d812 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(transparent,#000 12%,#000 90%,transparent)}
-.sky-stage:after{content:"";position:absolute;width:270px;height:270px;border:1px dashed #7082bf2b;border-radius:50%;box-shadow:0 0 0 45px #8991c10a,0 0 0 90px #8991c107;animation:orbit 80s linear infinite}
-@keyframes orbit{to{transform:rotate(360deg)}}@keyframes body-spin{to{transform:rotateZ(360deg)}}@keyframes twinkle{0%,100%{opacity:.35}50%{opacity:1}}
-.stage-stars{position:absolute;inset:0;pointer-events:none}.stage-stars i{position:absolute;width:3px;height:3px;background:#dce5ff;box-shadow:0 0 8px #cedbff;animation:twinkle 3s ease-in-out infinite}.stage-stars i:nth-child(2n){animation-delay:1s}.stage-stars i:nth-child(3n){width:2px;height:2px;animation-delay:1.7s}
-.stage-label{position:absolute;top:15px;left:16px;color:#8294bd;font-size:9px;letter-spacing:.18em;font-weight:800}.distance-chip{position:absolute;right:15px;top:13px;font-size:9px;color:#aebcdb;letter-spacing:.08em}
-.orbit-line{position:absolute;width:42%;height:22%;border:1px solid #8290ce65;border-radius:50%;transform:rotate(-24deg);box-shadow:0 0 9px #8290ce17}.orbit-line.two{width:60%;height:38%;transform:rotate(18deg);border-color:#8ce9f129}
-.object-wrap{z-index:1;display:grid;place-items:center;gap:18px}.object-halo{position:absolute;width:175px;height:175px;border-radius:50%;background:radial-gradient(circle,#b3a0ff1f,transparent 68%);filter:blur(8px)}.big-sprite{position:relative;width:170px;height:170px;image-rendering:pixelated;filter:drop-shadow(0 0 18px #91a6ff77);animation:body-spin 42s linear infinite}.stage-caption{text-align:center;z-index:1;background:#090f22bc;border:1px solid #33446c;padding:8px 14px;font-size:10px;letter-spacing:.15em;color:#e3eaff}
-.gallery-head{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 3px 10px}.gallery-head b{font-size:10px;letter-spacing:.16em;color:#b7c5e2}.gallery-head span{font-size:10px;color:#8193b8}.filters{display:flex;gap:6px;flex-wrap:wrap;padding:0 3px 10px}.filter{border:1px solid #334369;background:#101a34;color:#9caccb;padding:7px 9px;font-size:10px;transition:.15s}.filter:hover,.filter.active{background:#25204c;color:#efe9ff;border-color:#9383dd}.body-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;max-height:166px;overflow:auto;padding:2px 2px 6px;scrollbar-color:#596a99 #10172c;scrollbar-width:thin}.body-card{min-width:0;border:1px solid #283658;background:#10182f;color:#bdc9e2;padding:5px 3px 7px;display:grid;justify-items:center;gap:3px;transition:transform .15s,border-color .15s,background .15s}.body-card:hover{transform:translateY(-2px);border-color:#7083c3}.body-card.selected{border-color:var(--gold);background:#272444;color:#fff1c3;box-shadow:inset 0 0 0 1px #ffd87922}.body-card canvas{width:34px;height:34px;image-rendering:pixelated}.body-card span{display:block;width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:9px;text-align:center}
-.footer{text-align:center;color:#65769c;font-size:10px;padding-top:23px;letter-spacing:.04em}.hint{color:#7182aa}
-@media(max-width:850px){.hero{display:block}.hero-stats{justify-content:flex-start;margin-top:17px}.layout{grid-template-columns:1fr}.facts{min-height:auto}.fact-footer{margin-top:22px}.sky-panel{min-height:510px}.body-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
-@media(max-width:520px){.shell{width:min(100% - 22px,1220px);padding-top:14px}.topbar{margin-bottom:24px}.top-tag{font-size:9px;padding:8px}.hero h1{font-size:37px}.hero p{font-size:13px}.facts{padding:22px;min-height:350px}.sky-panel{padding:8px;min-height:470px}.sky-stage{min-height:270px}.big-sprite{width:130px;height:130px}.object-halo{width:140px;height:140px}.stage-stars{inset:0}.body-grid{grid-template-columns:repeat(5,minmax(0,1fr));max-height:160px}.body-card canvas{width:30px;height:30px}.gallery-head{padding-top:12px}.filter{font-size:9px;padding:6px 7px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+:root{color-scheme:dark;--bg:#08091d;--panel:#11152d;--line:#30375f;--text:#f0efff;--muted:#a9aecf;--gold:#f8d68c;--cyan:#8fe7ee;--violet:#c7a9ff;--shadow:0 20px 60px #02030b99}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 76% 7%,#33316b 0,transparent 30%),radial-gradient(ellipse at 10% 77%,#20294c 0,transparent 32%),var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,sans-serif}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.42;background-image:radial-gradient(#e6e8ff 1px,transparent 1px),radial-gradient(#8ce9f1 1px,transparent 1px),radial-gradient(#b3a0ff 1px,transparent 1px);background-size:97px 89px,151px 127px,211px 173px;background-position:12px 20px,54px 73px,120px 6px}
+button{font:inherit;cursor:pointer}.shell{width:min(1180px,calc(100% - 36px));margin:auto;padding:24px 0 42px;position:relative}.topbar{display:flex;align-items:center;justify-content:space-between;margin-bottom:34px}.brand{display:flex;gap:11px;align-items:center;font-size:13px;font-weight:900;letter-spacing:.12em}.mark{display:grid;place-items:center;width:40px;height:40px;color:var(--gold);font-size:22px;background:#202349;border:1px solid #575a8b;box-shadow:0 0 25px #b3a0ff30}.tag{border:1px solid var(--line);background:#121630;padding:9px 13px;color:var(--cyan);font-size:10px;letter-spacing:.15em}.hero{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}.eyebrow{color:var(--cyan);font-size:10px;letter-spacing:.2em;font-weight:900}.hero h1{font-size:clamp(36px,5.5vw,62px);line-height:1.02;letter-spacing:-.055em;margin:11px 0 12px}.hero p{margin:0;color:var(--muted);font-size:14px;line-height:1.7;max-width:680px}.stats{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}.chip{border:1px solid var(--line);background:#11152ddd;padding:9px 11px;font-size:10px;color:#d3d8f0;white-space:nowrap}.chip b{color:var(--gold)}
+.layout{display:grid;grid-template-columns:minmax(280px,.87fr) minmax(390px,1.3fr);gap:16px;align-items:stretch}.panel{position:relative;background:linear-gradient(155deg,#141a39f2,#0d1126f7);border:1px solid var(--line);box-shadow:var(--shadow)}.info{padding:clamp(21px,3vw,31px);display:flex;flex-direction:column;min-height:540px}.info:before,.visual:before{content:"";position:absolute;inset:5px;border:1px solid #fff1;pointer-events:none}.meta{display:flex;align-items:center;gap:9px;color:var(--gold);font-size:10px;letter-spacing:.14em;font-weight:900}.dot{width:8px;height:8px;background:var(--accent);box-shadow:0 0 12px var(--accent)}h2{font-size:clamp(32px,4vw,46px);letter-spacing:-.04em;margin:18px 0 4px}.symbol{color:var(--accent);font-size:21px;letter-spacing:.1em}.date{color:#d5dbf2;font-size:13px;margin:13px 0 17px}.rule{height:1px;background:linear-gradient(90deg,var(--accent),transparent);margin-bottom:16px}.label{font-size:9px;letter-spacing:.17em;color:var(--violet);font-weight:900;margin:0 0 8px}.copy{font-size:13px;line-height:1.8;color:#e1e6fb;margin:0}.extra{font-size:11px;line-height:1.75;color:var(--muted);margin:12px 0 0}.traits{display:flex;gap:6px;flex-wrap:wrap;margin-top:17px}.trait{font-size:9px;color:#d5d9f2;padding:6px 8px;border:1px solid #3a426c;background:#191d3a}.info-foot{margin-top:auto;padding-top:22px;color:#9da6ca;font-size:9px;line-height:1.6}.visual{padding:12px;min-height:540px;display:flex;flex-direction:column}.stage{position:relative;overflow:hidden;flex:1;min-height:315px;display:grid;place-items:center;border:1px solid #2c365f;background:radial-gradient(ellipse at 50% 48%,#282958 0,#121632 34%,#090d20 76%);isolation:isolate}.stage:before{content:"";position:absolute;inset:0;opacity:.42;background-image:linear-gradient(#8ba2d812 1px,transparent 1px),linear-gradient(90deg,#8ba2d812 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(transparent,#000 12%,#000 90%,transparent)}.stage:after{content:"";position:absolute;width:260px;height:260px;border:1px dashed #9d9cd037;border-radius:50%;box-shadow:0 0 0 42px #8991c10a,0 0 0 84px #8991c107;animation:orbit 80s linear infinite}@keyframes orbit{to{transform:rotate(360deg)}}@keyframes turn{to{transform:rotateZ(360deg)}}@keyframes twinkle{50%{opacity:.3;transform:scale(.7)}}.stars{position:absolute;inset:0;pointer-events:none}.stars i{position:absolute;width:3px;height:3px;background:#e5e9ff;box-shadow:0 0 8px #cedbff;animation:twinkle 3s ease-in-out infinite}.stars i:nth-child(3n){width:2px;height:2px}.orbital{position:absolute;width:56%;height:34%;border:1px solid #8796d333;border-radius:50%;transform:rotate(-22deg)}.orbital.two{width:74%;height:48%;transform:rotate(25deg);border-color:#8ce9f122}.stage-label{position:absolute;top:14px;left:15px;color:#8f9cc1;font-size:8px;letter-spacing:.17em;font-weight:800}.stage-kind{position:absolute;right:14px;top:13px;color:#b3bfdc;font-size:8px;letter-spacing:.1em}.sigil-wrap{z-index:1;display:grid;justify-items:center;gap:12px}.halo{position:absolute;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent),transparent 72%),transparent 68%);opacity:.42;filter:blur(12px)}.sigil{position:relative;width:min(220px,58vw);height:min(220px,58vw);max-width:220px;max-height:220px;image-rendering:pixelated;filter:drop-shadow(0 0 17px var(--accent));animation:turn 48s linear infinite}.caption{z-index:1;background:#090e22d9;border:1px solid #414b76;padding:8px 14px;color:#f1edff;font-size:9px;letter-spacing:.18em}.gallery-head{display:flex;justify-content:space-between;padding:14px 3px 9px;color:#c4cdec;font-size:9px;letter-spacing:.14em;font-weight:800}.gallery-head span{color:#8d9bc1;font-weight:500;letter-spacing:0}.filters{display:flex;gap:5px;flex-wrap:wrap;padding:0 2px 9px}.filter{border:1px solid #343d65;background:#11162f;color:#9ea9ce;padding:6px 8px;font-size:9px}.filter:hover,.filter.active{background:#29244c;color:#f3edff;border-color:#a494ef}.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;max-height:161px;overflow:auto;padding:2px 2px 6px;scrollbar-color:#596a99 #10172c;scrollbar-width:thin}.card{min-width:0;border:1px solid #2b3559;background:#10162e;color:#c9d1ed;padding:5px 3px 7px;display:grid;justify-items:center;gap:2px;transition:.15s}.card:hover{transform:translateY(-2px);border-color:#8392cc}.card.selected{border-color:var(--gold);background:#29264b;color:#fff1c3;box-shadow:inset 0 0 0 1px #ffd87922}.card canvas{width:35px;height:35px;image-rendering:pixelated}.card span{width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:center;font-size:8px}.footer{text-align:center;color:#8290b2;font-size:9px;line-height:1.7;padding:20px 12px 0;max-width:870px;margin:auto}.footer a{color:#bdb0ff}@media(max-width:850px){.hero{display:block}.stats{justify-content:flex-start;margin-top:15px}.layout{grid-template-columns:1fr}.info{min-height:390px}.visual{min-height:510px}.grid{grid-template-columns:repeat(6,minmax(0,1fr))}}@media(max-width:520px){.shell{width:calc(100% - 22px);padding-top:14px}.topbar{margin-bottom:24px}.tag{font-size:8px;padding:8px}.hero h1{font-size:38px}.hero p{font-size:12px}.info{padding:21px;min-height:375px}.visual{padding:8px;min-height:475px}.stage{min-height:270px}.sigil{width:160px;height:160px}.halo{width:150px;height:150px}.grid{grid-template-columns:repeat(4,minmax(0,1fr));max-height:156px}.card canvas{width:31px;height:31px}.filter{font-size:8px;padding:6px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 </style>
 </head>
-<body>
-<main class="shell">
-<header class="topbar"><div class="brand"><span class="brand-mark">✦</span> ОДОНЫ АТЛАС</div><span class="top-tag">PIXEL COSMOS · ТАНИН МЭДЭХҮЙН АЯЛАЛ</span></header>
-<section class="hero"><div><div class="eyebrow">САНСРЫГ НЭЭХ АЯЛАЛ</div><h1>Оддын ертөнцөд тавтай морил.</h1><p>Баруун талын одон биетийг сонгоод пиксел дүрсийг нь эргүүлэн хар. Зүүн талаас нэр, төрөл, сонирхолтой баримтыг нь уншаарай.</p></div><div class="hero-stats"><span class="stat-chip"><b>28</b> одон биет</span><span class="stat-chip">Гариг · Од · Дагуул</span><span class="stat-chip">Галактик · Мананцар</span></div></section>
-<section class="layout">
-<article class="panel facts" aria-live="polite">
-<div class="fact-type"><i class="pixel-dot" id="factDot"></i><span id="factType"></span></div>
-<h2 id="factName"></h2>
-<p class="subtitle" id="factIntro"></p>
-<div class="rule"></div>
-<div class="fact-label">СОНИРХОЛТОЙ БАРИМТ</div>
-<p class="fact-copy" id="factText"></p>
-<p class="fact-extra" id="factExtra"></p>
-<div class="fact-footer"><i class="source-dot"></i><span id="factScale">ПИКСЕЛ ДҮРС · ХЭМЖЭЭГ ХАРЬЦУУЛСАНГҮЙ</span></div>
-</article>
-<aside class="panel sky-panel">
-<div class="sky-stage" id="skyStage">
-<div class="stage-stars" id="stageStars"></div><span class="stage-label">ОДОН ОРНЫ ЗУРАГЛАЛ</span><span class="distance-chip" id="stageType"></span>
-<div class="orbit-line"></div><div class="orbit-line two"></div><div class="object-halo"></div>
-<div class="object-wrap"><canvas class="big-sprite" id="featuredSprite" width="40" height="40" aria-label="Сонгосон одон биетийн пиксел зураг"></canvas><div class="stage-caption" id="stageCaption"></div></div>
-</div>
-<div class="gallery-head"><b>СОНГОЖ СУДЛАХ</b><span id="objectCount">28 биет</span></div>
-<div class="filters" id="filters" aria-label="Одон биетийн төрөл"></div>
-<div class="body-grid" id="bodyGrid" aria-label="Одон биет сонгох жагсаалт"></div>
-</aside>
-</section>
-<footer class="footer">ОДДЫН АТЛАС · ПИКСЕЛЭЭР БҮТЭЭСЭН САНСАР · <span class="hint">Танин мэдэхүйн зориулалттай, хэмжээ ба зайг бодитоор харьцуулаагүй.</span></footer>
+<body><main class="shell">
+<header class="topbar"><div class="brand"><span class="mark">✦</span> ЗОДИАК · ОДНЫ ОРДЫН АЯЛАЛ</div><span class="tag">PIXEL CONSTELLATION · 12 ОРД</span></header>
+<section class="hero"><div><div class="eyebrow">ОДДЫН ДОТОРХ БЭЛГЭДЛИЙН ЕРТӨНЦ</div><h1>Өөрийн ордыг нээгээрэй.</h1><p>12 ордоос сонгон бэлгэдэл, хугацаа, махбод, эрхэс болон зурхайн уламжлал дахь тайлбарыг нь сонирхоорой.</p></div><div class="stats"><span class="chip"><b>12</b> орд</span><span class="chip">4 махбод</span><span class="chip">Пиксел одны зураг</span></div></section>
+<section class="layout"><article class="panel info" id="info" aria-live="polite"><div class="meta"><i class="dot"></i><span id="elementLabel"></span></div><h2 id="name"></h2><div class="symbol" id="symbol"></div><p class="date" id="date"></p><div class="rule"></div><p class="label">ОРДЫН ТУХАЙ</p><p class="copy" id="description"></p><p class="extra" id="detail"></p><div class="traits" id="traits"></div><div class="info-foot" id="tradition"></div></article>
+<aside class="panel visual"><div class="stage"><div class="stars" id="stars"></div><span class="stage-label">ОДНЫ БЭЛГЭДЭЛ · ПИКСЕЛ ДҮРС</span><span class="stage-kind" id="stageElement"></span><div class="orbital"></div><div class="orbital two"></div><div class="halo" id="halo"></div><div class="sigil-wrap"><canvas id="sigil" class="sigil" width="40" height="40" aria-label="Сонгосон ордын пиксел бэлгэдэл"></canvas><div class="caption" id="caption"></div></div></div><div class="gallery-head"><b>ОРД СОНГОХ</b><span id="count">12 орд</span></div><div class="filters" id="filters" aria-label="Махбодоор шүүх"></div><div class="grid" id="grid" aria-label="Орд сонгох жагсаалт"></div></aside></section>
+<footer class="footer">Энэхүү тоглоом нь зурхайн бэлгэдэл, соёлын уламжлалыг танилцуулна. Орд нь хүний зан чанар, ирээдүйг шинжлэх ухаанаар тогтоодоггүй. Барууны тропик зурхайн хугацаа нь ойролцоо бөгөөд жилээс шалтгаалан нэг өдөр хэлбэлзэж болно.</footer>
 </main>
 <script>
-const objects=[
-{id:'sun',name:'Нар',type:'Од',kind:'sun',color:'#ffd75e',x:25,y:24,intro:'Манай нарны аймгийн төвд орших G төрлийн од.',fact:'Нарны гэрэл Дэлхийд ойролцоогоор 8 минут 20 секундэд хүрдэг.',extra:'Нарны аймгийн нийт массын бараг бүх хэсэг Нар төвтэй системд багтдаг.'},
-{id:'mercury',name:'Буд',type:'Гариг',kind:'planet',color:'#b7a995',x:12,y:18,intro:'Нарнаас хамгийн ойр, хамгийн жижиг гариг.',fact:'Буд Нарыг нэг бүтэн тойроход Дэлхийн 88 хоног орчим зарцуулдаг.',extra:'Өдөр ба шөнийн температурын ялгаа нь маш их.'},
-{id:'venus',name:'Сугар',type:'Гариг',kind:'planet',color:'#f0bb76',x:27,y:12,intro:'Дэлхийтэй ойролцоо хэмжээтэй ч халуун, өтгөн агаар мандалтай.',fact:'Сугар бол Нарны аймгийн хамгийн халуун гадаргатай гариг.',extra:'Нягт нүүрсхүчлийн хийн агаар мандал нь дулааныг хүчтэй барьдаг.'},
-{id:'earth',name:'Дэлхий',type:'Гариг',kind:'earth',color:'#55a8eb',x:44,y:18,intro:'Одоогоор амьдрал оршдог нь мэдэгдэж буй цорын ганц ертөнц.',fact:'Дэлхийн гадаргын ойролцоогоор 71 хувийг ус бүрхдэг.',extra:'Манай гаригийг нэг байгалийн дагуул болох Сар тойрдог.'},
-{id:'moon',name:'Сар',type:'Дагуул',kind:'moon',color:'#d8d7d0',x:54,y:30,intro:'Дэлхийн байгалийн дагуул бөгөөд шөнийн тэнгэрийн хамгийн тод биет.',fact:'Сар Дэлхийгээ тойрохдоо өөрийн тэнхлэгээ эргэх хугацаатайгаа бараг адил хугацаа зарцуулдаг тул бидэнд нэг талаа үргэлж харуулдаг.',extra:'Гадарга дээрх тогоо нь олон тэрбум жилийн мөрийг хадгалжээ.'},
-{id:'mars',name:'Ангараг',type:'Гариг',kind:'planet',color:'#e77852',x:64,y:14,intro:'Улаан өнгөөрөө танигдсан, олон робот судлуулагчтай гариг.',fact:'Ангараг дээрх Олимп уул нь Нарны аймгийн хамгийн том галт уул юм.',extra:'Гадаргын улаан туяа нь төмрийн исэл буюу зэвнээс үүдэлтэй.'},
-{id:'jupiter',name:'Бархасбадь',type:'Гариг',kind:'banded',color:'#d59b66',x:82,y:23,intro:'Нарны аймгийн хамгийн том гариг, хийн аварга.',fact:'Бархасбадийн Их Улаан Толбо нь олон зуун жилийн турш ажиглагдсан аварга шуурга юм.',extra:'Хэдэн арван дагуултай; Ганимед нь түүнийг тойрдог.'},
-{id:'io',name:'Ио',type:'Дагуул',kind:'moon',color:'#eacb56',x:76,y:37,intro:'Бархасбадийн идэвхтэй дагуул.',fact:'Ио нь Нарны аймагт хамгийн галт уулын идэвхтэй биетүүдийн нэг.',extra:'Бархасбадийн хүчтэй таталцал дотоод хэсгийг нь халдаг.'},
-{id:'europa',name:'Европа',type:'Дагуул',kind:'ice',color:'#dedac7',x:87,y:39,intro:'Мөсөн гадаргынхаа доор шингэн далай агуулж болзошгүй дагуул.',fact:'Европагийн мөсөн бүрхүүлийн доор дэлхийн далайгаас ч их усан далай байж магадгүй гэж судлаачид үздэг.',extra:'Тиймээс ирээдүйн сансрын судалгааны сонирхол татдаг байгалийн ертөнц юм.'},
-{id:'ganymede',name:'Ганимед',type:'Дагуул',kind:'moon',color:'#aaa292',x:94,y:29,intro:'Бархасбадийг тойрдог, Нарны аймгийн хамгийн том дагуул.',fact:'Ганимед нь Буд гарагаас ч том бөгөөд өөрийн соронзон оронтой цорын ганц мэдэгдэж буй дагуул.',extra:'Мөсөн гадаргынхаа доор далай байж болзошгүй.'},
-{id:'saturn',name:'Санчир',type:'Гариг',kind:'ringed',color:'#e5c477',x:18,y:48,intro:'Том, тод цагиргаараа алдартай хийн аварга.',fact:'Санчирын цагираг нь олон жижиг мөс, чулуулаг хэсгээс тогтдог.',extra:'Титан, Энцелад зэрэг олон сонирхолтой дагуултай.'},
-{id:'titan',name:'Титан',type:'Дагуул',kind:'moon',color:'#e2a852',x:30,y:60,intro:'Санчирын хамгийн том дагуул, өтгөн агаар мандалтай хүйтэн ертөнц.',fact:'Титан бол гадарга дээрээ шингэн метан, этаны нуур, голтой гэдгээрээ онцлог.',extra:'Дэлхийгээс гадна гадаргуу дээрээ шингэн тогтдог гэдгээр мэдэгдэж буй цөөхөн ертөнцийн нэг.'},
-{id:'uranus',name:'Тэнгэрийн ван',type:'Гариг',kind:'ice',color:'#8bd7d4',x:44,y:51,intro:'Цайвар цэнхэр өнгөтэй мөсөн аварга гариг.',fact:'Тэнгэрийн ван бараг хажуу талаараа эргэдэг мэт, тэнхлэгийн хазайлт нь ойролцоогоор 98 градус.',extra:'Түүний агаар мандалд метан агуулагддаг тул цэнхэр ногоон өнгөтэй харагдана.'},
-{id:'neptune',name:'Далайн ван',type:'Гариг',kind:'ice',color:'#527be8',x:58,y:62,intro:'Нарнаас хамгийн хол орших найм дахь гариг.',fact:'Далайн вангийн агаар мандалд маш хүчтэй салхи, аварга шуургууд үүсдэг.',extra:'Нарыг нэг тойроход Дэлхийн 165 жил орчим зарцуулна.'},
-{id:'pluto',name:'Плутон',type:'Одой гараг',kind:'dwarf',color:'#c59b83',x:72,y:56,intro:'Койперын бүсэд орших алдартай одой гараг.',fact:'Плутон өөрийн таван дагуултай; хамгийн том нь Харон.',extra:'2006 онд Олон улсын одон орон судлалын холбоо одой гараг гэж ангилсан.'},
-{id:'ceres',name:'Церера',type:'Одой гараг',kind:'dwarf',color:'#aaa8a1',x:85,y:63,intro:'Ангараг ба Бархасбадийн хоорондох астероидын бүсэд оршино.',fact:'Церера бол астероидын бүсийн хамгийн том биет бөгөөд дотоод Нарны аймгийн одой гараг юм.',extra:'НАСА-гийн Dawn хөлөг түүнийг тойрон судалсан.'},
-{id:'enceladus',name:'Энцелад',type:'Дагуул',kind:'ice',color:'#def1e5',x:7,y:63,intro:'Санчирын жижигхэн боловч идэвхтэй мөсөн дагуул.',fact:'Энцеладын өмнөд туйлаас усны уур, мөсөн ширхэгийн оргилтууд гардаг.',extra:'Оргилтын материалд далд далайн тухай судлахад хэрэгтэй бодисууд байдаг.'},
-{id:'halley',name:'Халлейн сүүлт од',type:'Сүүлт од',kind:'comet',color:'#8ce9f1',x:10,y:79,intro:'Дэлхийгээс нүдээр харж болох алдартай богино хугацааны сүүлт од.',fact:'Халлейн сүүлт од Нарыг ойролцоогоор 76 жил тутам тойрдог.',extra:'Түүний хамгийн сүүлд ойртсон үе 1986 он байв; дараагийн удаа 2061 онд эргэн ирнэ.'},
-{id:'sun-star',name:'Сириус',type:'Од',kind:'star',color:'#b9e5ff',x:28,y:82,intro:'Шөнийн тэнгэрт харагддаг хамгийн тод од.',fact:'Сириус нь Их Нохойн одны ордод орших хос одны систем юм.',extra:'Дэлхийгээс ойролцоогоор 8.6 гэрлийн жилийн зайтай.'},
-{id:'polaris',name:'Алтан гадас',type:'Од',kind:'star',color:'#f4e6aa',x:44,y:82,intro:'Хойд зүгийн чиглэлийг заахад тусалдаг туйлын од.',fact:'Алтан гадас хойд тэнгэрийн туйлтай маш ойр байрладаг ч шөнийн тэнгэрийн хамгийн тод од биш.',extra:'Дэлхий эргэхэд бусад одод түүнийг тойрон эргэж буй мэт харагддаг.'},
-{id:'betelgeuse',name:'Бетельгейзе',type:'Од',kind:'star',color:'#ff9875',x:59,y:83,intro:'Орион одны ордны улаан супер аварга од.',fact:'Бетельгейзе маш том улаан супер аварга од бөгөөд Орионы мөрөн хэсэгт харагддаг.',extra:'Түүний хэмжээ цаг хугацаанд өөрчлөгдөж, гадаргын идэвх нь одон орны сонирхол татдаг.'},
-{id:'vega',name:'Вега',type:'Од',kind:'star',color:'#d7e7ff',x:76,y:83,intro:'Лир одны ордны тод цэнхэр цагаан од.',fact:'Вега дэлхийн тэнгэрт харагддаг хамгийн тод оддын нэг бөгөөд 25 гэрлийн жилийн орчим зайтай.',extra:'Хойд хагас бөмбөрцөгт зуны тэнгэрийн гурвалжин оддын нэг.'},
-{id:'proxima',name:'Проксима Центавр',type:'Од',kind:'star',color:'#ff8065',x:92,y:80,intro:'Нарнаас бусад оддын дундаас Дэлхийд хамгийн ойр орших од.',fact:'Проксима Центавр ойролцоогоор 4.24 гэрлийн жилийн зайтай.',extra:'Центавр одны системийн гурван одны хамгийн жижиг, бүдэг гишүүн.'},
-{id:'milkyway',name:'Сүүн зам',type:'Галактик',kind:'galaxy',color:'#bba9ff',x:14,y:94,intro:'Нарны аймаг болон хэдэн зуун тэрбум оддыг агуулдаг галактик.',fact:'Сүүн зам нь саваа хэлбэрийн мушгиа галактик; манай Нар Орионы салаанд байрладаг.',extra:'Нарны аймаг галактикийн төвийг нэг бүтэн тойроход 200 гаруй сая жил орчим шаардана.'},
-{id:'andromeda',name:'Андромеда',type:'Галактик',kind:'galaxy',color:'#ffc99d',x:33,y:94,intro:'Сүүн замтай хамгийн ойр орших том галактик.',fact:'Андромеда галактик Дэлхийгээс ойролцоогоор 2.5 сая гэрлийн жилийн зайтай.',extra:'Хотын гэрлээс хол харанхуй шөнө бүдэг толбо шиг нүдэнд үзэгдэж болно.'},
-{id:'orion',name:'Орионы мананцар',type:'Мананцар',kind:'nebula',color:'#ff9dc9',x:52,y:95,intro:'Шинэ одод үүсэж буй хий, тоосны асар том үүл.',fact:'Орионы мананцар бол Дэлхийд хамгийн ойр орших том од үүсэх бүсүүдийн нэг.',extra:'Орионы одны ордын сэлмийн хэсэгт дурангаар харж болно.'},
-{id:'crab',name:'Хавчны мананцар',type:'Мананцар',kind:'nebula',color:'#ffb277',x:71,y:95,intro:'Од дэлбэрсний дараа үлдсэн хий, тоос, цэнэгт бөөмийн үүл.',fact:'Хавчны мананцар нь 1054 онд ажиглагдсан суперновагийн үлдэгдэл юм.',extra:'Төв хэсэгтээ маш хурдан эргэдэг нейтрон од буюу пульсартай.'},
-{id:'m87',name:'M87* хар нүх',type:'Хар нүх',kind:'blackhole',color:'#ffbe77',x:91,y:94,intro:'Алс холын M87 галактикийн төвд байдаг аварга хар нүх.',fact:'2019 онд M87*-ийн эргэн тойрны халуун хийн гэрэлт цагираг болон хар нүхний сүүдрийг анх удаа дүрсэлсэн.',extra:'Event Horizon Telescope-ийн дэлхий даяарх радиотелескопуудын хамтарсан ажиглалтаар зургийг бүтээжээ.'}
+const signs=[
+{id:'aries',name:'Хонь',symbol:'♈',dates:'3-р сарын 21 – 4-р сарын 19',element:'Гал',planet:'Ангараг',color:'#ff8d71',constellation:[[5,22],[12,12],[18,18],[25,9],[33,16],[28,27],[17,30]],description:'Зурхайн тойргийн эхний орд. Хаврын эхэн, шинэ эхлэлтэй холбон дүрсэлдэг.',detail:'Эртний Грекийн домогт Хонины дүрс нь алтан ноостой хуцтай холбогдоно. Ордны бэлгэдэл нь хуцын эвэр.',traits:['Эрч хүч','Эхлэл','Зориг']},
+{id:'taurus',name:'Үхэр',symbol:'♉',dates:'4-р сарын 20 – 5-р сарын 20',element:'Газар',planet:'Сугар',color:'#a8d58e',constellation:[[6,10],[13,17],[19,23],[25,17],[33,10],[28,27],[19,32],[10,27]],description:'Хаврын дунд үетэй холбогддог, тогтвортой байдлыг бэлгэддэг орд.',detail:'Үхрийн ордны нэр нь эртний тэнгэрийн зураглалын нэг хэсэг. Бодит Үхрийн одны ордод Плеяды хэмээх оддын бөөгнөрөл бий.',traits:['Тогтвортой','Байгаль','Тууштай']},
+{id:'gemini',name:'Ихэр',symbol:'♊',dates:'5-р сарын 21 – 6-р сарын 20',element:'Агаар',planet:'Буд',color:'#f3cf72',constellation:[[8,7],[10,16],[12,25],[14,34],[29,7],[27,16],[25,25],[23,34],[12,12],[26,12]],description:'Ихэр хоёр дүрээр тэмдэглэгддэг орд. Харилцаа, санаа солилцох бэлгэдэлтэй.',detail:'Домогт ихэр ах дүү Кастор, Поллуксын нэртэй холбоотой. Одны ордод ч энэ хоёр нэрээр нэрлэгдсэн тод од бий.',traits:['Сониуч','Харилцаа','Санаа']},
+{id:'cancer',name:'Мэлхий',symbol:'♋',dates:'6-р сарын 21 – 7-р сарын 22',element:'Ус',planet:'Сар',color:'#8bdbe2',constellation:[[7,11],[15,17],[22,23],[31,29],[11,30],[18,23],[26,17],[33,11]],description:'Зуны эхэнтэй холбогддог усан махбодын орд. Хавч хэлбэрийн тэмдэгтэй.',detail:'Грекийн домогт Мэлхийн дүр Гераклтай тулалдсан аварга хавчны тухай өгүүлдэг. Энэ одны ордод Бийчний бөөгнөрөл оршино.',traits:['Дотно холбоо','Халамж','Дурсамж']},
+{id:'leo',name:'Арслан',symbol:'♌',dates:'7-р сарын 23 – 8-р сарын 22',element:'Гал',planet:'Нар',color:'#ffb45f',constellation:[[6,14],[13,8],[20,12],[23,19],[19,25],[12,28],[8,22],[27,8],[32,12],[35,17],[29,19],[23,19]],description:'Зуны дунд үетэй холбогддог, арслангийн дүрээр танигдсан орд.',detail:'Арслангийн одны ордод Регул хэмээх тод од бий. Эртний одон орны уламжлалд арслангийн дүр олон соёлд гардаг.',traits:['Бүтээлч','Илэрхийлэл','Өгөөмөр']},
+{id:'virgo',name:'Охин',symbol:'♍',dates:'8-р сарын 23 – 9-р сарын 22',element:'Газар',planet:'Буд',color:'#c6a6ff',constellation:[[5,10],[11,17],[10,26],[17,32],[20,23],[25,16],[28,8],[32,19],[35,29],[20,23]],description:'Зун намрын заагтай холбогддог, улаан буудайн түрүү барьсан охины дүртэй орд.',detail:'Охины одны орд нь зодиакын одны ордуудаас хамгийн том талбайтай. Спика бол тэндэхийн хамгийн тод од.',traits:['Ажигч','Эмх цэгц','Ур чадвар']},
+{id:'libra',name:'Жинлүүр',symbol:'♎',dates:'9-р сарын 23 – 10-р сарын 22',element:'Агаар',planet:'Сугар',color:'#f1a9cf',constellation:[[7,13],[16,13],[25,13],[34,13],[10,26],[18,22],[27,26],[33,22]],description:'Жинлүүрийн тэнцвэрийн дүрээр тэмдэглэдэг зурхайн цорын ганц амьгүй биетийн орд.',detail:'Жинлүүрийн одны орд эртний Ромын үеэс оддын зураглалд орсон. Өмнө нь Хилэнцийн хавчууртай хамт дүрсэлдэг байсан уламжлал бий.',traits:['Тэнцвэр','Хамтын ажиллагаа','Шударга ёс']},
+{id:'scorpio',name:'Хилэнц',symbol:'♏',dates:'10-р сарын 23 – 11-р сарын 21',element:'Ус',planet:'Плутон',color:'#ff768e',constellation:[[5,12],[12,18],[18,15],[24,21],[29,18],[33,24],[29,28],[23,30],[17,34],[11,31],[8,25]],description:'Намрын гүнтэй холбогддог, хилэнцийн сүүлтэй дүрээр танигдсан орд.',detail:'Хилэнцийн одны ордод Антарес нэртэй улаан аварга од оршдог. Нэр нь Грекийн дайны бурхан Аресын нэртэй төстэй гэсэн утгаас гаралтай.',traits:['Гүнзгий','Тууштай','Хувирал']},
+{id:'sagittarius',name:'Нум',symbol:'♐',dates:'11-р сарын 22 – 12-р сарын 21',element:'Гал',planet:'Бархасбадь',color:'#ff9b68',constellation:[[6,30],[14,23],[22,15],[30,7],[26,17],[22,15],[33,19],[22,15],[16,7],[22,15],[10,16]],description:'Нум сумаа онилсон харваачийн дүр. Өвлийн эхэнтэй холбон тайлбарладаг.',detail:'Нумын одны орд тэнгэрийн Сүүн замын төвийн чиглэлд харагддаг. Цайны данхтай төстэй оддын дүрс нь ажиглагчдад танигдсан.',traits:['Эрэл хайгуул','Өргөн хүрээ','Өөдрөг үзэл']},
+{id:'capricorn',name:'Матар',symbol:'♑',dates:'12-р сарын 22 – 1-р сарын 19',element:'Газар',planet:'Санчир',color:'#d5b785',constellation:[[6,12],[13,8],[19,12],[25,8],[32,13],[31,22],[25,29],[18,32],[11,28],[8,21],[18,17],[27,21]],description:'Өвлийн туйлын ойролцоо эхэлдэг, ямаа-загасны домгийн дүртэй орд.',detail:'Матарын одны орд нь зодиакын хамгийн бүдэг одны ордуудын нэг. Эртний дүрслэлүүдэд ямааны урд бие, загасны сүүлтэйгээр гардаг.',traits:['Хичээл зүтгэл','Зорилго','Тэвчээр']},
+{id:'aquarius',name:'Хумх',symbol:'♒',dates:'1-р сарын 20 – 2-р сарын 18',element:'Агаар',planet:'Тэнгэрийн ван',color:'#79bcff',constellation:[[6,12],[12,9],[18,13],[24,9],[31,12],[7,22],[13,19],[19,23],[25,19],[32,22],[12,31],[19,28],[27,32]],description:'Ус асгагчийн дүрээр тэмдэглэдэг агаар махбодын орд.',detail:'Хумхын одны ордод олон галактик, мананцар харагддаг. Зурхайн “усан” нэртэй ч махбодын ангиллаар агаарын орд юм.',traits:['Шинэлэг санаа','Нөхөрлөл','Бие даах']},
+{id:'pisces',name:'Загас',symbol:'♓',dates:'2-р сарын 19 – 3-р сарын 20',element:'Ус',planet:'Далай ван',color:'#89a9ff',constellation:[[6,11],[13,14],[19,18],[24,24],[30,29],[34,24],[29,19],[23,16],[18,12],[11,8],[19,18],[16,27],[11,33],[5,29],[8,24],[16,27]],description:'Хоёр загас утсаар холбогдсон дүртэй, өвөл хаврын заагтай холбогдох орд.',detail:'Загасны одны ордод Альриша хэмээх од хоёр загасны дүрсийг холбож буй мэт харагддаг.',traits:['Төсөөлөл','Уян хатан','Энэрэнгүй']}
 ];
-const filters=['Бүгд','Гариг','Одой гараг','Дагуул','Од','Галактик','Мананцар','Сүүлт од','Хар нүх'];
-let selectedId='sun',activeFilter='Бүгд';
-const $=id=>document.getElementById(id);
-function drawPixelSprite(canvas,obj){
- const ctx=canvas.getContext('2d'),s=40,cx=20,cy=20;ctx.clearRect(0,0,s,s);
- const hex=obj.color.slice(1),r=parseInt(hex.slice(0,2),16),g=parseInt(hex.slice(2,4),16),b=parseInt(hex.slice(4,6),16);
- const rgb=(rr,gg,bb)=>'rgb('+Math.max(0,Math.min(255,rr))+','+Math.max(0,Math.min(255,gg))+','+Math.max(0,Math.min(255,bb))+')';
- const highlight=rgb(r+92,g+92,b+92),light=rgb(r+58,g+58,b+58),midlight=rgb(r+27,g+27,b+27),mid=rgb(r,g,b),shade=rgb(r*.72,g*.72,b*.72),dark=rgb(r*.48,g*.48,b*.48),deep=rgb(r*.24,g*.24,b*.24);
- const px=(x,y,c)=>{if(x>=0&&x<s&&y>=0&&y<s){ctx.fillStyle=c;ctx.fillRect(x,y,1,1)}};
- const inDisk=(x,y,rad)=>((x-cx)*(x-cx)+(y-cy)*(y-cy)<=rad*rad);
- if(obj.kind==='star'||obj.kind==='sun'){
-  const radius=obj.id==='proxima'?7:obj.id==='betelgeuse'?12:obj.id==='sun'?11:9;
-  for(let y=cy-radius;y<=cy+radius;y++)for(let x=cx-radius;x<=cx+radius;x++){
-   const dx=Math.abs(x-cx),dy=Math.abs(y-cy),d=dx+dy;
-   if(obj.id==='sun'){
-    if(dx*dx+dy*dy<=radius*radius){let c=((x*7+y*11)%9<3)?'#ff9a31':((x+y)%5===0?'#fff1a0':mid);if(dx<4&&dy<4)c='#fff3bc';px(x,y,c)}
-   }else if(dx*dx+dy*dy<=radius*radius){let c=(d<5)?'#fffef0':mid;if(obj.id==='betelgeuse'&&((x+y*2)%7<2))c='#ffb07c';if(obj.id==='proxima'&&d>8)c=dark;px(x,y,c)}
-  }
-  if(obj.id==='sun'){
-   for(let i=0;i<8;i++){const a=i*Math.PI/4;for(let t=0;t<5;t++){const x=Math.round(cx+Math.cos(a)*(radius+1+t)),y=Math.round(cy+Math.sin(a)*(radius+1+t));px(x,y,t<2?'#fff0a4':'#ffab49')}}
-  }else if(obj.id==='sirius'){
-   for(let i=0;i<15;i++){px(cx,cy-15+i,'#cceeff');px(cx-15+i,cy,'#cceeff')}px(cx,cy,'#ffffff');px(cx-1,cy-1,'#ffffff');
-  }else if(obj.id==='polaris'){
-   for(let i=0;i<7;i++){px(cx-3+i,cy-3,'#fff3bd');px(cx-3+i,cy+3,'#fff3bd');px(cx-3,cy-3+i,'#fff3bd');px(cx+3,cy-3+i,'#fff3bd')}px(cx,cy,'#ffffff');
-  }else if(obj.id==='vega'){
-   for(let i=0;i<11;i++){px(cx,cy-11+i,'#d9ecff');px(cx-11+i,cy,'#d9ecff')}for(let i=-5;i<=5;i++){px(cx+i,cy+i,'#a9cfff');px(cx+i,cy-i,'#a9cfff')}
-  }else if(obj.id==='betelgeuse'){
-   for(let i=0;i<5;i++){px(cx-12+i,cy-13,'#ffb088');px(cx+8+i,cy+12,'#e96855')}px(cx-2,cy-2,'#ffd0a3');
-  }else if(obj.id==='proxima'){
-   px(cx-9,cy-2,'#ff6c56');px(cx+8,cy+3,'#ff6c56');px(cx,cy-10,'#ffaf74');px(cx,cy+9,'#ffaf74');
-  }
- }else if(obj.kind==='galaxy'){
-  for(let y=4;y<36;y++)for(let x=4;x<36;x++){
-   const dx=x-cx,dy=y-cy,rad=Math.sqrt(dx*dx+dy*dy),ang=Math.atan2(dy,dx),ellipse=Math.sqrt(dx*dx+(dy*(obj.id==='andromeda' ? 0.56 : 1))**2);
-   if(rad<3)px(x,y,'#fff4ce');
-   else if(obj.id==='milkyway'&&Math.abs(dy)<2&&Math.abs(dx)<9)px(x,y,'#ffe7aa');
-   else if(ellipse<15&&Math.sin(ang*2.1+rad*.28)>.13)px(x,y,rad<8?light:mid);
-   else if(ellipse<15&&Math.sin(ang*2.1+rad*.28)>-.1)px(x,y,dark);
-  }
-  if(obj.id==='andromeda')for(let x=10;x<31;x++)px(x,cy,'#ffe1ae');
- }else if(obj.kind==='nebula'){
-  if(obj.id==='orion'){
-   const clouds=[[8,7,11,7],[18,9,12,9],[5,14,12,10],[13,16,16,11],[22,20,9,8],[10,25,13,7]];
-   clouds.forEach((c,i)=>{for(let y=c[1];y<c[1]+c[3];y++)for(let x=c[0];x<c[0]+c[2];x++)if(((x*3+y*5+i)%7)<5)px(x,y,i%2?'#ed84bd':mid)});
-   [[18,13],[19,13],[18,14],[20,14],[19,15],[15,10],[24,22]].forEach(([x,y])=>px(x,y,'#fff1df'));
-  }else{
-   for(let y=5;y<35;y++)for(let x=5;x<35;x++){const dx=x-cx,dy=y-cy,rad=Math.sqrt(dx*dx+dy*dy),ang=Math.atan2(dy,dx),filament=Math.sin(ang*11+rad*.8);if(rad<3)px(x,y,'#fff1bf');else if(rad<15&&filament>.1)px(x,y,rad%4<2?'#ffbe75':mid);else if(rad<15&&filament<-.55)px(x,y,dark)}
-   for(let i=0;i<10;i++)px(cx+(i%5)-2,cy+Math.floor(i/5)-1,'#fff2d3');
-  }
- }else if(obj.kind==='blackhole'){
-  for(let y=3;y<37;y++)for(let x=3;x<37;x++){const dx=x-cx,dy=y-cy,d=Math.sqrt(dx*dx+dy*dy),ang=Math.atan2(dy,dx),ring=d>10&&d<15;if(ring)px(x,y,(ang>-.2&&ang<2.6)?'#ffe19a':(d<12?'#ff8d48':'#bc66ff'));else if(d>7&&d<=10)px(x,y,'#8c68d9');else if(d<=6)px(x,y,'#02030a')}
-  for(let x=10;x<30;x++){px(x,cy-8,'#ffd98a');if(x%2===0)px(x,cy-7,'#ff954e')}
- }else if(obj.kind==='comet'){
-  for(let i=0;i<27;i++){const x=2+i,y=9+Math.round(i*.43);px(x,y,i%4===0?'#dffaff':'#56cde9');px(x,y+1,i%3===0?'#90f1fa':'#467ecb');if(i%3===0)px(x,y-1,'#8ce9f1')}
-  for(let y=13;y<27;y++)for(let x=23;x<37;x++){const d=(x-29)*(x-29)+(y-20)*(y-20);if(d<42)px(x,y,d<12?'#fff5ce':(d<25?'#f7b966':mid))}
- }else{
-  const ring=obj.kind==='ringed'||obj.id==='uranus';
-  if(ring)for(let y=7;y<34;y++)for(let x=1;x<39;x++){const dx=(x-cx)/19,dy=(y-cy)/8,d=dx*dx+dy*dy;if(d>.74&&d<1.55)px(x,y,d>1.3?'#a38e67':'#f3dbab');if(d>.92&&d<1.04)px(x,y,'#fff0c2')}
-  for(let y=4;y<36;y++)for(let x=4;x<36;x++)if(inDisk(x,y,15)){
-   const dx=x-cx,dy=y-cy,edge=Math.sqrt(dx*dx+dy*dy);let c=edge>13.5?deep:(dx< -5?light:(dx>8?dark:mid));
-   if(edge<10&&dx<0&&dy<0)c=highlight;else if(edge<12&&dy< -5)c=midlight;else if(edge>11&&dx>2)c=shade;
-   const grain=(x*17+y*13+obj.id.length*7)%43;if(grain===0||grain===1)c=midlight;else if(grain===9)c=shade;
-   if(obj.id==='earth'){
-    const mx=Math.floor((x-5)/1.5),my=Math.floor((y-5)/1.5);
-    const land=[[8,2,3,3],[5,5,4,6],[11,8,5,3],[12,11,4,7],[5,14,3,3],[15,13,3,4],[2,16,3,2]];
-    const isLand=land.some(a=>mx>=a[0]&&mx<a[0]+a[2]&&my>=a[1]&&my<a[1]+a[3]);c=isLand?(dy<0?'#8bd879':'#3c9a61'):(dy<0?'#55b9f6':'#2765bb');
-    if((x+y*2)%17===0)c='#d4f0ff';
-   }else if(obj.id==='jupiter'){
-    const bands=[['#d7b28d',6],['#b76c4f',3],['#efd0a1',5],['#a95e44',2],['#e4bb8e',5],['#c27a53',3],['#f0d0a0',4]];let yy=4;for(const band of bands){if(y>=yy&&y<yy+band[1]){c=band[0];break}yy+=band[1]}
-    if((x-27)*(x-27)/22+(y-23)*(y-23)/10<1)c=(x+y)%2?'#e65e45':'#f58a60';
-   }else if(obj.id==='saturn'){
-    const bands=['#f3d899','#d3ad72','#efd5a2','#c8a16e','#f4dfb1'];c=bands[Math.floor((y-4)/6)%bands.length];if(y===18||y===19)c='#c28f5e';
-   }else if(obj.id==='uranus'){
-    c=[7,8,17,18,27,28].includes(y)?'#a1e8df':(dx< -4?'#baf4ee':'#6bb8c3');
-   }else if(obj.id==='neptune'){
-    c=[9,10,17,18,25,26].includes(y)?'#3765c8':(dx< -4?'#83b4ff':'#3451ae');if((x-25)*(x-25)/17+(y-16)*(y-16)/8<1)c='#152d70';
-   }else if(obj.id==='venus'){
-    c=[8,9,15,16,23,24,29].includes(y)?'#ffe0a3':(dx< -3?'#f7d38e':'#b87645');if((x+y)%13<3)c='#f8e4b5';
-   }else if(obj.id==='mercury'){
-    c=(x+y)%6===0?'#d2c7b4':(dx< -4?'#bbb1a1':'#746d65');
-    const craters=[[12,12,2],[24,13,2],[17,25,3],[10,22,1],[26,27,1]];craters.forEach(a=>{const d=(x-a[0])*(x-a[0])+(y-a[1])*(y-a[1]);if(d<=a[2]*a[2])c=d>a[2]*a[2]*.45?'#dad0bf':'#777168'});
-   }else if(obj.id==='mars'){
-    c=(x*5+y*3)%11<3?'#a94438':(dx< -4?'#f19169':'#a84437');if(y<8||y>32)c=(dx*dx<20)?'#f4dfbf':'#d98562';
-    if((x-24)*(x-24)+(y-18)*(y-18)<5)c='#f3a779';
-   }else if(obj.id==='pluto'){
-    c=(y<14&&x>17)?'#e2bba0':(dx< -4?'#d1a68a':'#825e59');
-    const hx=(x-24)/8,hy=-(y-22)/8;if(Math.pow(hx*hx+hy*hy-1,3)-hx*hx*hy*hy*hy<=0)c='#f4dfc0';
-   }else if(obj.id==='ceres'){
-    c=(x+y)%7===0?'#d4d2ca':(dx< -4?'#bcbcb6':'#777c82');if((x-24)*(x-24)+(y-13)*(y-13)<4)c='#fff2cb';
-   }else if(obj.id==='io'){
-    c=(dx< -4?'#fff082':'#d59a37');if((x*7+y*3)%19<5)c='#b95036';if((x+y*5)%23<5)c='#f9db63';
-   }else if(obj.id==='europa'){
-    c=(dx< -4?'#f2e7c9':'#c7bca9');if(Math.abs(x-(17+Math.sin(y*.45)*8))<1)c='#9b685b';if(Math.abs(x-(10+Math.sin(y*.3)*5))<1)c='#8b6557';
-   }else if(obj.id==='ganymede'){
-    c=[9,10,11,24,25].includes(y)?'#826f62':(dx< -4?'#c6b49a':'#807b77');if((x+y)%15<3)c='#ded0b5';
-   }else if(obj.id==='titan'){
-    c=(y<12||y>29)?'#e5b35f':(dx< -4?'#e8bd6b':'#b97334');if((x-25)*(x-25)+(y-23)*(y-23)<5)c='#524943';if((x-11)*(x-11)+(y-18)*(y-18)<3)c='#4f4440';
-   }else if(obj.id==='enceladus'){
-    c=(dx< -4?'#ffffff':'#a9d8e9');if(Math.abs(x-(17+Math.sin(y*.35)*7))<1)c='#4d98bb';if(Math.abs(x-(22+Math.cos(y*.35)*5))<1)c='#d8f8ff';
-   }else if(obj.id==='moon'){
-    c=dx< -4?'#ecebe4':'#a5a6a3';const craters=[[12,12,3],[25,13,2],[18,24,3],[10,26,1],[27,26,2],[20,9,1]];craters.forEach(a=>{const d=(x-a[0])*(x-a[0])+(y-a[1])*(y-a[1]);if(d<=a[2]*a[2])c=d>a[2]*a[2]*.5?'#d8d8d3':'#777b80'});
-   }
-   const fleck=(x*19+y*23+obj.id.length*11)%59;if(fleck===0)c=dy<0?light:midlight;else if(fleck===3)c=shade;
-   px(x,y,c);
-  }
-  if(ring){for(let y=21;y<34;y++)for(let x=1;x<39;x++){const dx=(x-cx)/18,dy=(y-19)/9,d=dx*dx+dy*dy;if(d>.83&&d<1.52)px(x,y,d>1.3?'#8d785b':'#f4dba5');if(d>.98&&d<1.08)px(x,y,'#fff0c2')}}
- }
-}
-function selectObject(id){
- selectedId=id;const o=objects.find(x=>x.id===id);if(!o)return;
- $('factType').textContent=o.type;$('factDot').style.background=o.color;$('factDot').style.color=o.color;
- $('factName').textContent=o.name;$('factIntro').textContent=o.intro;$('factText').textContent=o.fact;$('factExtra').textContent=o.extra;
- $('stageType').textContent=o.type.toUpperCase();$('stageCaption').textContent=o.name.toUpperCase();
- drawPixelSprite($('featuredSprite'),o);
- document.querySelectorAll('.body-card').forEach(b=>b.classList.toggle('selected',b.dataset.id===id));
-}
-function renderFilters(){
- const box=$('filters');box.replaceChildren();
- filters.forEach(type=>{const b=document.createElement('button');b.className='filter'+(type===activeFilter?' active':'');b.textContent=type;b.onclick=()=>{activeFilter=type;renderFilters();renderGallery()};box.appendChild(b)})
-}
-function renderGallery(){
- const box=$('bodyGrid');box.replaceChildren();
- const visible=objects.filter(o=>activeFilter==='Бүгд'||o.type===activeFilter);
- $('objectCount').textContent=visible.length+' биет';
- visible.forEach(o=>{const b=document.createElement('button');b.className='body-card'+(o.id===selectedId?' selected':'');b.dataset.id=o.id;b.title=o.name+' · '+o.type;b.setAttribute('aria-label',o.name+' сонгох');const c=document.createElement('canvas');c.width=40;c.height=40;drawPixelSprite(c,o);const label=document.createElement('span');label.textContent=o.name;b.append(c,label);b.onclick=()=>selectObject(o.id);box.appendChild(b)})
-}
-function makeStars(){const box=$('stageStars');for(let i=0;i<54;i++){const s=document.createElement('i');s.style.left=(Math.random()*98)+'%';s.style.top=(Math.random()*98)+'%';s.style.animationDelay=(Math.random()*3)+'s';box.appendChild(s)}}
-makeStars();renderFilters();renderGallery();selectObject(selectedId);
-</script>
-</body>
-</html>
+const elements=['Бүгд','Гал','Газар','Агаар','Ус'];let chosen='aries',filter='Бүгд';const $=id=>document.getElementById(id);const palette={Гал:'#ff966d',Газар:'#a8d58e',Агаар:'#a7c8ff',Ус:'#83dce5'};
+function draw(canvas,s){const c=canvas.getContext('2d');c.clearRect(0,0,40,40);const pts=s.constellation;c.strokeStyle=s.color;c.fillStyle=s.color;c.lineWidth=1.25;c.beginPath();pts.forEach((p,i)=>{const x=p[0],y=p[1];i?c.lineTo(x,y):c.moveTo(x,y)});c.stroke();pts.forEach((p,i)=>{c.fillStyle=i===0?'#fff7ce':s.color;c.fillRect(p[0]-1,p[1]-1,2,2);if(i%3===0){c.fillStyle='#fff4d4';c.fillRect(p[0],p[1],1,1)}});c.fillStyle='#fff';c.fillRect(19,19,2,2)}
+function select(id){chosen=id;const s=signs.find(x=>x.id===id);const info=$('info');info.style.setProperty('--accent',s.color);$('elementLabel').textContent=s.element.toUpperCase()+' МАХБОД · '+s.planet.toUpperCase()+' ЭРХЭС';$('name').textContent=s.name;$('symbol').textContent=s.symbol+'  ·  '+s.planet;$('date').textContent=s.dates;$('description').textContent=s.description;$('detail').textContent=s.detail;$('stageElement').textContent=s.element.toUpperCase()+' · '+s.planet.toUpperCase();$('caption').textContent=s.name.toUpperCase()+' '+s.symbol;$('halo').style.setProperty('--accent',s.color);draw($('sigil'),s);$('sigil').setAttribute('aria-label',s.name+' ордын пиксел одны зураг');const tr=$('traits');tr.replaceChildren();[...s.traits,s.element+' махбод'].forEach(t=>{const el=document.createElement('span');el.className='trait';el.textContent=t;tr.appendChild(el)});$('tradition').textContent='Уламжлалт зурхайд: '+s.element+' махбод · эрхэс: '+s.planet+'. Энэ нь бэлгэдлийн тайлбар бөгөөд шинжлэх ухааны зан чанарын үнэлгээ биш.';document.querySelectorAll('.card').forEach(b=>b.classList.toggle('selected',b.dataset.id===id))}
+function renderFilters(){const box=$('filters');box.replaceChildren();elements.forEach(e=>{const b=document.createElement('button');b.className='filter'+(e===filter?' active':'');b.textContent=e;b.onclick=()=>{filter=e;renderFilters();renderGrid()};box.appendChild(b)})}
+function renderGrid(){const box=$('grid');box.replaceChildren();const list=signs.filter(s=>filter==='Бүгд'||s.element===filter);$('count').textContent=list.length+' орд';list.forEach(s=>{const b=document.createElement('button');b.className='card'+(s.id===chosen?' selected':'');b.dataset.id=s.id;b.title=s.name+' · '+s.dates;b.setAttribute('aria-label',s.name+' ордыг сонгох');const c=document.createElement('canvas');c.width=40;c.height=40;draw(c,s);const span=document.createElement('span');span.textContent=s.name;b.append(c,span);b.onclick=()=>select(s.id);box.appendChild(b)})}
+function makeStars(){for(let i=0;i<58;i++){const e=document.createElement('i');e.style.left=Math.random()*98+'%';e.style.top=Math.random()*98+'%';e.style.animationDelay=Math.random()*3+'s';$('stars').appendChild(e)}}makeStars();renderFilters();renderGrid();select(chosen);
+</script></body></html>
+
 
